@@ -25,9 +25,9 @@ No root access is required.
 
 ---
 
-## Demo
+## Video!
 
-### ROG Phone 9 Pro
+### Rog-Together-Emulator
 
 [![Demo on ROG Phone 9 Pro and ROG Phone 3 Strix](Video/Working!.mp4)]
 
