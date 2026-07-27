@@ -78,9 +78,8 @@ That allowed a standard Android phone to answer the ROG Phone in the same genera
 
 | Role | Device | Android version | Software / firmware version | Result |
 |---|---|---:|---|---|
-| ROG Phone | ASUS ROG Phone 9 Pro | `TO BE ADDED` | `TO BE ADDED` | Working |
-| ROG Phone | ASUS ROG Phone 3 Strix | `TO BE ADDED` | `TO BE ADDED` | Working |
-| Emulator phone | `TO BE ADDED` | `TO BE ADDED` | `TO BE ADDED` | Working |
+| ROG Phone | ASUS ROG Phone 9 Pro | `36.0810.1810.80` | `Android 16` | Working |
+| Emulator phone | ASUS ROG Phone 3 Strix | `18.0410.2203.201` | `Android 11` | Working |
 
 ### Expected compatibility
 
