@@ -27,17 +27,11 @@ No root access is required.
 
 ## Demo
 
-<!-- Replace the links below with your real videos -->
-
 ### ROG Phone 9 Pro
 
-[![ROG Together Emulator demo on ROG Phone 9 Pro](docs/media/rog-phone-9-pro-thumbnail.jpg)](YOUR_VIDEO_LINK_HERE)
+[![Demo on ROG Phone 9 Pro and ROG Phone 3 Strix](Video/Working!.mp4)]
 
-### ROG Phone 3 Strix
-
-[![ROG Together Emulator demo on ROG Phone 3 Strix](docs/media/rog-phone-3-strix-thumbnail.jpg)](YOUR_VIDEO_LINK_HERE)
-
-> One of the phones used during testing had a broken screen. It was viewed and controlled from a PC using **scrcpy**.  
+> The Rog Phone 3 Strix had a broken screen. It was viewed and controlled from a PC using **scrcpy**.  
 > scrcpy was only used to display and control the phone; it was not involved in the NFC communication.
 
 ---
