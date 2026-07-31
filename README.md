@@ -78,12 +78,21 @@ That allowed a standard Android phone to answer the ROG Phone in the same genera
 
 | Role | Device | Android version | Software / firmware version | Result |
 |---|---|---:|---|---|
-| ROG Phone | ASUS ROG Phone 9 Pro | `36.0810.1810.80` | `Android 16` | Working |
-| Emulator phone | ASUS ROG Phone 3 Strix | `18.0410.2203.201` | `Android 11` | Working |
+| Receiving ROG Phone | ASUS ROG Phone 9 Pro | `Android 16` | `36.0810.1810.80` | ✅ Working |
+| Emulator phone | ASUS ROG Phone 3 Strix | `Android 11` | `18.0410.2203.201` | ✅ Working |
+| Emulator phone | Samsung Galaxy S21 | `Android version not recorded` | `Firmware version not recorded` | ✅ Working |
 
 ### Expected compatibility
 
-ROG Phone 8 compatibility is likely, but it has not yet been verified by this project.
+The emulator has now been successfully tested on both an ASUS ROG Phone and a non-ROG Samsung device.
+
+This confirms that the emulator phone does not need to be a ROG Phone. It should work on other Android devices that support:
+
+- NFC;
+- Android Host Card Emulation;
+- third-party HCE services.
+
+ROG Phone 8 compatibility as the receiving device is likely, but it has not yet been verified by this project.
 
 Other ROG Phone generations may also work if they use the same ROG Together NFC interaction.
 
