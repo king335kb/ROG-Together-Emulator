@@ -1,7 +1,7 @@
 # ROG Together Emulator
 
 <p align="center">
-  <strong>Use a regular NFC-capable Android phone with ASUS ROG Together.</strong>
+  <strong>Use a regular NFC-capable Android phone to emulate a second device for ASUS ROG Together.</strong>
 </p>
 
 <p align="center">
@@ -25,13 +25,13 @@ No root access is required.
 
 ---
 
-## Video!
+## Demo video
 
-### Rog-Together-Emulator
+### ROG Together Emulator
 
 [![Demo on ROG Phone 9 Pro and ROG Phone 3 Strix](Video/Working!.mp4)]
 
-> The Rog Phone 3 Strix had a broken screen. It was viewed and controlled from a PC using **scrcpy**.  
+> The ROG Phone 3 Strix had a broken screen. It was viewed and controlled from a PC using **scrcpy**.  
 > scrcpy was only used to display and control the phone; it was not involved in the NFC communication.
 
 ---
